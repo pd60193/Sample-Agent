@@ -27,10 +27,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+  	          "node_modules/primeicons/primeicons.css",
             ]
           },
           "configurations": {
@@ -39,7 +40,7 @@
                 {
                   "type": "initial",
                   "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumError": "5MB"
                 },
                 {
                   "type": "anyComponentStyle",
